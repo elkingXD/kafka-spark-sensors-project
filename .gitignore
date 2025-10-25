@@ -1,0 +1,34 @@
+# Archivos de datos
+datos/
+logs/
+
+# Archivos temporales
+*.tmp
+*.log
+*.cache
+*.pyc
+__pycache__/
+
+# Configuraciones locales
+config/local*.properties
+
+# Entornos virtuales
+venv/
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Kafka
+/kafka-logs/
+
+# Spark
+spark-warehouse/
+derby.log
